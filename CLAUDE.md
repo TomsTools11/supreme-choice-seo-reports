@@ -4,11 +4,19 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this repo is
 
-A deliverables folder for client-facing SEO keyword reports, not an application. There is **no build, no test suite, no package manager, no linter, and no git repo** — nothing to run. Work here means editing two content files directly.
+A deliverables folder for client-facing SEO keyword reports, not an application. There is **no build, no test suite, no package manager, and no linter** — nothing to run. Work here means editing content files directly; the site is served as static files straight from the repo root.
 
 Client: Supreme Choice Insurance Solutions (contact: John Hunt), Rancho Cucamonga, CA. Reports are produced under GOAL Performance Marketing branding.
 
-Files are dated `M-D-YY` (`7-19-26` = July 19, 2026) and accumulate as pairs, one pair per research run. Filenames contain spaces — quote them in shell commands.
+Report files are dated `M-D-YY` (`7-19-26` = July 19, 2026) and accumulate as pairs, one pair per research run. Names are hyphenated and URL-safe because they are served directly as paths — never introduce spaces into a filename here.
+
+## Deployment
+
+Static site on Vercel, deployed from GitHub (`TomsTools11/supreme-choice-seo-reports`) — a push to `main` is the deploy. There is no build command, install step, or output directory; Vercel serves the repo root.
+
+`vercel.json` sets `cleanUrls: false`, so **every internal link must keep its `.html` extension**. Dropping the extension 404s. `.vercelignore` keeps `README.md`, `CLAUDE.md`, and local tooling dirs off the live site.
+
+`index.html` is the hub: GOAL sidebar plus a `.cards` grid, one card per report. Its stylesheet and GOAL logo SVG are spliced verbatim from the sibling repo `../sc-review-report/index.html` so the two Supreme Choice sites stay identical — port changes from there rather than hand-editing tokens. Adding a report means adding both a `.cards` entry and a sidebar `nav` link.
 
 ## The paired-file model
 
@@ -16,8 +24,8 @@ The two files are **complementary views of one 60-keyword dataset, and neither i
 
 | File | Holds | Lacks |
 |---|---|---|
-| `Supreme Choice SEO Keyword Strategy 7-19-26.md` | one row per keyword: cluster, keyword, search intent, page title (50–60 chars), meta description (140–160 chars) | search volume, CPC |
-| `Supreme Choice SEO Keyword Report 7-19-26.html` | volume, CPC, cluster subtotals, charts, recommendations | titles, descriptions |
+| `Supreme-Choice-SEO-Keyword-Strategy-7-19-26.md` | one row per keyword: cluster, keyword, search intent, page title (50–60 chars), meta description (140–160 chars) | search volume, CPC |
+| `Supreme-Choice-SEO-Keyword-Report-7-19-26.html` | volume, CPC, cluster subtotals, charts, recommendations | titles, descriptions |
 
 The HTML calls the `.md` "the companion table" and depends on it for the title/description deliverable. Edit them together.
 
