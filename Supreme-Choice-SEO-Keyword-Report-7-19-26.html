@@ -3,26 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Supreme Choice Insurance Solutions &mdash; SEO Keyword Strategy &middot; July 2026</title>
+<title>Supreme Choice Insurance — SEO Audit — July 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{
-  --blue:#057BE5; --blue-hover:#0C6EC5; --sky:#308ED6; --mint:#3BEECA; --mint-d:#0fae8f;
+  --blue:#057BE5; --blue-hover:#0C6EC5; --sky:#2D90EE; --mint:#3BEECA; --mint-d:#0fae8f;
   --navy:#00172D; --navy-2:#062c4e; --navy-deep:#001020;
   --ink:#0F1B2D; --body:#2B3442; --muted:#6A7482;
   --white:#fff; --off:#F8FAFC; --gray:#EFF2F7; --divider:#EDF1F5; --line:#E2E8F0;
-  --success:#2BBF7A; --warning:#F0A93B;
+  --success:#2BBF7A; --warning:#F0A93B; --error:#E5484D;
 }
 *{margin:0;padding:0;box-sizing:border-box;}
 html{-webkit-font-smoothing:antialiased;scroll-behavior:smooth;}
 body{font-family:'Inter',system-ui,sans-serif;background:var(--gray);color:var(--body);line-height:1.55;}
 .shell{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:288px 1fr;min-height:100vh;background:var(--white);}
-
-/* ---------- Sidebar ---------- */
 .side{background:var(--navy);color:#cfe0ee;padding:34px 30px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;}
-.side .logo{height:30px;align-self:flex-start;margin-bottom:38px;}
+.side .logo{margin-bottom:38px;}
 .side .eb{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#2D90EE;}
 .side h1{font-size:27px;font-weight:900;color:#fff;line-height:1.08;letter-spacing:-.02em;margin:10px 0 14px;}
 .side .who{font-size:13px;color:#a7c2da;line-height:1.6;}
@@ -33,94 +31,74 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--gray);color:var(-
 .side nav a .dot{width:6px;height:6px;border-radius:50%;background:#3a6386;flex-shrink:0;}
 .side nav a:hover .dot{background:var(--mint);}
 .side .foot{margin-top:auto;padding-top:24px;border-top:1px solid rgba(255,255,255,.12);font-size:11px;color:#6f93b3;line-height:1.6;}
-
-/* ---------- Main ---------- */
 .main{padding:46px 52px 60px;}
 .block{margin-bottom:46px;scroll-margin-top:24px;}
 .bhead{display:flex;align-items:center;gap:12px;margin-bottom:20px;}
 .bhead .ix{font-size:12px;font-weight:800;color:var(--blue);font-variant-numeric:tabular-nums;background:#E6F1FD;padding:4px 9px;border-radius:6px;}
 .bhead h2{font-size:22px;font-weight:800;color:var(--ink);letter-spacing:-.01em;}
 .bhead p{font-size:13.5px;color:var(--muted);margin-top:3px;}
-
-/* ---------- Exec ---------- */
 .exec{background:var(--off);border:1px solid var(--line);border-radius:14px;padding:24px 28px;margin-bottom:46px;}
 .exec p{font-size:15.5px;line-height:1.62;color:var(--body);}
 .exec p b{color:var(--ink);font-weight:700;}
-
-/* ---------- KPI cards ---------- */
 .kgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
 .kc{border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--white);}
 .kc .v{font-size:26px;font-weight:900;color:var(--ink);letter-spacing:-.02em;line-height:1;}
 .kc .k{font-size:12.5px;color:var(--body);font-weight:600;margin-top:9px;}
 .kc .d{font-size:11.5px;color:var(--muted);margin-top:2px;}
-
-/* ---------- LOB split: donut + table ---------- */
 .split{display:grid;grid-template-columns:300px 1fr;gap:18px;}
 .panel{border:1px solid var(--line);border-radius:14px;padding:24px;background:var(--white);}
 .panel .pt{font-size:13px;font-weight:700;color:var(--ink);text-transform:uppercase;letter-spacing:.04em;margin-bottom:18px;}
 .donut-wrap{display:flex;flex-direction:column;align-items:center;}
 .donut{position:relative;width:180px;height:180px;}
 .donut .center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;}
-.donut .center .n{font-size:38px;font-weight:900;color:var(--ink);letter-spacing:-.02em;line-height:1;}
-.donut .center .l{font-size:11px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin-top:2px;}
-.legend{width:100%;margin-top:20px;display:flex;flex-direction:column;gap:9px;}
-.legend .li{display:flex;align-items:center;gap:9px;font-size:13px;}
-.legend .li .sw{width:10px;height:10px;border-radius:3px;}
+.donut .center .n{font-size:30px;font-weight:900;color:var(--ink);letter-spacing:-.02em;line-height:1;}
+.donut .center .l{font-size:10px;color:var(--muted);font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin-top:3px;text-align:center;}
+.legend{width:100%;margin-top:20px;display:flex;flex-direction:column;gap:8px;}
+.legend .li{display:flex;align-items:center;gap:9px;font-size:12.5px;}
+.legend .li .sw{width:10px;height:10px;border-radius:3px;flex-shrink:0;}
 .legend .li .nm{color:var(--body);font-weight:500;}
 .legend .li .vl{margin-left:auto;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums;}
 .ltable{width:100%;border-collapse:collapse;}
-.ltable th{font-size:10.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;text-align:left;padding:0 0 12px;border-bottom:1px solid var(--line);}
-.ltable th.r,.ltable td.r{text-align:right;padding-right:26px;}
-.ltable td{padding:15px 0;border-bottom:1px solid var(--divider);font-size:13.5px;color:var(--body);vertical-align:top;}
+.ltable th{font-size:10.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;text-align:left;padding:0 8px 12px 0;border-bottom:1px solid var(--line);}
+.ltable th.r,.ltable td.r{text-align:right;}
+.ltable td{padding:13px 8px 13px 0;border-bottom:1px solid var(--divider);font-size:13px;color:var(--body);vertical-align:top;}
 .ltable tr:last-child td{border-bottom:none;}
-.ltable .nm{font-weight:800;color:var(--ink);font-size:14px;display:flex;align-items:center;gap:9px;}
-.ltable .nm .bd{width:8px;height:8px;border-radius:50%;}
-.ltable .tag{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:3px 8px;border-radius:6px;margin-top:5px;}
-.tag.blue{background:#E3F0FD;color:var(--blue-hover);} .tag.mint{background:#D6F7EE;color:var(--mint-d);} .tag.amber{background:#FDF0DA;color:#9a6712;}
-.ltable .big{font-size:20px;font-weight:900;color:var(--ink);letter-spacing:-.02em;}
-.ltable .sub{font-size:11.5px;color:var(--muted);line-height:1.45;max-width:260px;}
-
-/* ---------- Funnel ---------- */
+.ltable .nm{font-weight:700;color:var(--ink);font-size:13.5px;}
+.tag{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:3px 8px;border-radius:6px;white-space:nowrap;}
+.tag.blue{background:#E3F0FD;color:var(--blue-hover);} .tag.mint{background:#D6F7EE;color:var(--mint-d);}
+.tag.amber{background:#FDF0DA;color:#9a6712;} .tag.red{background:#FDE2E4;color:#b02a30;} .tag.gray{background:#EFF2F7;color:#5a6472;}
+.ltable .sub{font-size:11.5px;color:var(--muted);line-height:1.5;}
+.ltable .mono{font-family:ui-monospace,Menlo,monospace;font-size:11.5px;color:var(--ink);background:var(--off);border:1px solid var(--divider);border-radius:5px;padding:1px 6px;}
 .fpanel{border:1px solid var(--line);border-radius:14px;padding:26px 28px;background:var(--white);}
 .fstep{display:flex;align-items:center;gap:16px;margin-bottom:11px;}
-.fstep .lab{width:140px;flex-shrink:0;text-align:right;font-size:13px;font-weight:600;color:var(--ink);}
+.fstep .lab{width:170px;flex-shrink:0;text-align:right;font-size:13px;font-weight:600;color:var(--ink);}
 .fstep .lab small{display:block;font-weight:500;color:var(--muted);font-size:11px;}
-.fbar{flex:1;height:42px;background:var(--gray);border-radius:8px;overflow:hidden;}
-.fbar i{display:flex;align-items:center;height:100%;border-radius:8px;width:0;color:#fff;font-weight:800;font-size:15px;padding-left:15px;transition:width 1.1s cubic-bezier(.2,.7,.2,1);}
-.fstep .pct{width:54px;flex-shrink:0;font-size:12px;color:var(--muted);font-weight:700;text-align:right;}
-.fnote{font-size:13px;color:var(--muted);line-height:1.6;margin-top:18px;padding-top:16px;border-top:1px solid var(--divider);}
+.fbar{flex:1;height:38px;background:var(--gray);border-radius:8px;overflow:hidden;}
+.fbar i{display:flex;align-items:center;height:100%;border-radius:8px;width:0;color:#fff;font-weight:800;font-size:14px;padding-left:13px;transition:width 1.1s cubic-bezier(.2,.7,.2,1);min-width:4px;}
+.fstep .pct{width:82px;flex-shrink:0;font-size:13px;color:var(--ink);font-weight:800;text-align:right;font-variant-numeric:tabular-nums;}
+.fnote{font-size:12.5px;color:var(--muted);line-height:1.6;margin-top:18px;padding-top:16px;border-top:1px solid var(--divider);}
 .fnote b{color:var(--ink);font-weight:700;}
-
-/* ---------- Recommendations ---------- */
+.kwbar{display:flex;align-items:center;gap:8px;}
+.kwbar .tr{flex:1;height:8px;background:var(--gray);border-radius:4px;overflow:hidden;max-width:110px;}
+.kwbar .tr i{display:block;height:100%;background:var(--sky);border-radius:4px;width:0;transition:width 1s cubic-bezier(.2,.7,.2,1);}
 .plan{border:1px solid var(--line);border-radius:14px;overflow:hidden;}
 .pstep{display:flex;gap:18px;padding:20px 24px;border-top:1px solid var(--divider);background:var(--white);}
 .pstep:first-child{border-top:none;}
 .pstep .num{flex-shrink:0;width:36px;height:36px;border-radius:9px;background:#E6F1FD;color:var(--blue);font-weight:800;font-size:15px;display:flex;align-items:center;justify-content:center;}
 .pstep .h{font-size:15px;font-weight:800;color:var(--ink);}
-.pstep .b{font-size:13.5px;color:var(--body);line-height:1.55;margin-top:3px;}
-.cad{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px;max-width:520px;}
-.cad .c{border:1px solid var(--line);border-radius:9px;padding:12px 14px;background:var(--off);}
-.cad .c .w{font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:700;}
-.cad .c .n{font-size:18px;font-weight:900;color:var(--blue);margin:4px 0 1px;}
-.cad .c .s{font-size:11px;color:var(--muted);}
-
-
-.fstep .lab{width:252px;font-size:12.5px;}
-.kwgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
-.kwpanel{border:1px solid var(--line);border-radius:12px;background:var(--white);padding:18px 20px;break-inside:avoid;}
-.kwh{font-size:13px;font-weight:800;color:var(--ink);display:flex;align-items:center;margin-bottom:10px;}
-.kwh .kwt{margin-left:auto;font-size:11px;font-weight:700;color:var(--blue);background:#E6F1FD;padding:3px 8px;border-radius:6px;}
-.kwli{display:flex;align-items:baseline;gap:10px;padding:5px 0;border-bottom:1px solid var(--divider);font-size:12.5px;}
-.kwli:last-child{border-bottom:none;}
-.kwli .kw{color:var(--body);}
-.kwli .kv{margin-left:auto;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap;}
-@media(max-width:700px){.kwgrid{grid-template-columns:1fr;}}
-
+.pstep .meta{font-size:11px;color:var(--muted);font-weight:600;margin-top:2px;text-transform:uppercase;letter-spacing:.05em;}
+.pstep .b{font-size:13.5px;color:var(--body);line-height:1.55;margin-top:6px;}
+.pstep .b b{color:var(--ink);}
+.code{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:var(--ink);background:var(--off);border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin-top:8px;line-height:1.6;white-space:pre-wrap;word-break:break-word;}
+.code .cm{color:var(--muted);}
+.code .del{color:#b02a30;text-decoration:line-through;}
+.code .add{color:#0f7a4d;}
 @media print{
   body{background:#fff;} .shell{display:block;max-width:none;}
   .side{position:static;height:auto;flex-direction:row;align-items:center;justify-content:space-between;padding:20px 30px;}
   .side nav,.side .foot{display:none;} .side h1{margin:0;}
-  .kc,.fpanel,.panel,.plan{break-inside:avoid;}
+  .kc,.fpanel,.panel,.plan,.pstep{break-inside:avoid;}
+  .fbar i,.kwbar .tr i{width:var(--pw) !important;}
 }
 @media(max-width:900px){
   .shell{grid-template-columns:1fr;}
@@ -130,244 +108,225 @@ body{font-family:'Inter',system-ui,sans-serif;background:var(--gray);color:var(-
   .kgrid{grid-template-columns:1fr 1fr;}
   .split{grid-template-columns:1fr;}
 }
-@media(max-width:560px){ .kgrid,.cad{grid-template-columns:1fr;} .fstep .lab{width:96px;} }
-
+@media(max-width:560px){ .kgrid{grid-template-columns:1fr;} .fstep .lab{width:96px;} }
 </style>
 </head>
 <body>
-<div class="shell" data-screen-label="SEO keyword strategy">
+<div class="shell" data-screen-label="SEO audit report">
 
   <aside class="side">
-    <svg class="logo" viewBox="0 0 152 34" width="134" height="30" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GOAL"><circle cx="17" cy="17" r="14.5" fill="none" stroke="#fff" stroke-width="2.4"/><circle cx="17" cy="17" r="9" fill="none" stroke="#fff" stroke-width="2.2" opacity=".75"/><circle cx="17" cy="17" r="3.4" fill="#3BEECA"/><text x="40" y="24.5" font-family="Inter,system-ui,sans-serif" font-weight="900" font-size="21" letter-spacing="3" fill="#fff">GOAL</text></svg>
-    <div class="eb">SEO Keyword Strategy</div>
-    <h1>Supreme Choice Insurance Solutions</h1>
-    <div class="who">Prepared for <b>John Hunt</b><br>Rancho Cucamonga, CA<br>Keyword research &middot; July 2026</div>
+    <svg class="logo" width="118" height="34" viewBox="0 0 118 34" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GOAL">
+      <circle cx="17" cy="17" r="14.5" stroke="#2D90EE" stroke-width="2"/>
+      <circle cx="17" cy="17" r="8.5" stroke="#2D90EE" stroke-width="2"/>
+      <circle cx="17" cy="17" r="3" fill="#2D90EE"/>
+      <text x="41" y="24" font-family="Inter, sans-serif" font-size="23" font-weight="900" letter-spacing="-0.5" fill="#FFFFFF">GOAL</text>
+    </svg>
+    <div class="eb">Website SEO Audit</div>
+    <h1>Supreme Choice Insurance</h1>
+    <div class="who"><b>supreme-choice.com</b><br>Rancho Cucamonga, CA<br>Audited July 21, 2026</div>
     <nav>
-      <a href="#s1"><span class="dot"></span>Key metrics</a>
-      <a href="#s2"><span class="dot"></span>Clusters and intent</a>
-      <a href="#s3"><span class="dot"></span>Top opportunities</a>
-      <a href="#s4"><span class="dot"></span>Recommendations</a>
-      <a href="#s5"><span class="dot"></span>Full keyword set</a>
+      <a href="#s1"><span class="dot"></span>Organic search position</a>
+      <a href="#s2"><span class="dot"></span>Audit findings</a>
+      <a href="#s3"><span class="dot"></span>Recommended keywords</a>
+      <a href="#s4"><span class="dot"></span>Content gaps</a>
+      <a href="#s5"><span class="dot"></span>Recommendations</a>
     </nav>
-    <div class="foot">GOAL Performance Marketing<br>Volume and CPC: Google Keyword Planner via Keywords Everywhere &middot; US &middot; July 19, 2026</div>
+    <div class="foot">GOAL Performance Marketing<br>Search data: Google Keyword Planner + clickstream, July 2026.</div>
   </aside>
 
   <main class="main">
 
     <div class="exec">
-      <p>This keyword strategy covers <b>60 search terms in 10 content clusters</b> built around non-standard auto and home coverage. Combined US search volume is <b>73,450 per month</b>; average CPC across measured terms is <b>$13.94</b>. Each keyword includes a page title of 50&ndash;60 characters and a meta description of 140&ndash;160 characters, delivered in the companion table. Publishing order is in Recommendations.</p>
+      <p>supreme-choice.com ranks in the top 30 for <b>12 keywords, all branded or address terms</b>, generating an estimated <b>21 organic visits per month</b>. The 60-keyword target set for non-standard auto and home represents <b>22,950 monthly searches</b>; the site currently ranks for none of them. The leading California non-standard competitor holds 3,934 ranking keywords and an estimated 10,700 monthly visits. Findings, the keyword plan, and a step-by-step implementation guide are below.</p>
     </div>
 
     <section class="block" id="s1">
-      <div class="bhead"><span class="ix">01</span><div><h2>Key metrics</h2><p>Google Keyword Planner &middot; US &middot; July 2026</p></div></div>
+      <div class="bhead"><span class="ix">01</span><div><h2>Organic search position</h2><p>Google US · top-30 rankings · July 2026</p></div></div>
       <div class="kgrid">
-        <div class="kc"><div class="v">60</div><div class="k">Target keywords</div><div class="d">10 clusters &middot; 6 keywords each</div></div>
-        <div class="kc"><div class="v">73,450</div><div class="k">Monthly searches</div><div class="d">Combined US volume, all 60 terms</div></div>
-        <div class="kc"><div class="v">34 of 60</div><div class="k">Terms with measured volume</div><div class="d">City-level terms report low national volume</div></div>
-        <div class="kc"><div class="v">$13.94</div><div class="k">Average CPC</div><div class="d">Across the 32 measured terms</div></div>
-        <div class="kc"><div class="v">$38.56</div><div class="k">Highest CPC</div><div class="d">buy car insurance online now</div></div>
-        <div class="kc"><div class="v">30 of 60</div><div class="k">Commercial intent</div><div class="d">Plus 10 local &middot; 7 transactional</div></div>
+        <div class="kc"><div class="v">21</div><div class="k">Est. monthly organic visits</div><div class="d">Google US search</div></div>
+        <div class="kc"><div class="v">12</div><div class="k">Ranking keywords</div><div class="d">All branded or address terms</div></div>
+        <div class="kc"><div class="v">0</div><div class="k">Non-branded rankings</div><div class="d">No product or geo queries in top 30</div></div>
+        <div class="kc"><div class="v">22,950</div><div class="k">Addressable monthly searches</div><div class="d">60-keyword target set (excl. "near me")</div></div>
+        <div class="kc"><div class="v">49,500</div><div class="k">"insurance agent near me"</div><div class="d">Served by proximity · Google Business Profile</div></div>
+        <div class="kc"><div class="v">3,934</div><div class="k">Top competitor's keywords</div><div class="d">Cost-U-Less Direct · 10,700 visits/mo</div></div>
+      </div>
+      <div class="fpanel" style="margin-top:18px;">
+        <div class="pt" style="font-size:13px;font-weight:700;color:var(--ink);text-transform:uppercase;letter-spacing:.04em;margin-bottom:18px;">Estimated monthly organic visits — CA non-standard agencies</div>
+        <div class="fstep"><div class="lab">Cost-U-Less Direct<small>3,934 keywords</small></div><div class="fbar"><i style="background:#0a3a6b;--pw:100%" data-w="100"></i></div><div class="pct">10,700</div></div>
+        <div class="fstep"><div class="lab">Adriana's Insurance<small>374 keywords</small></div><div class="fbar"><i style="background:#3a92e0;--pw:5%" data-w="5"></i></div><div class="pct">500</div></div>
+        <div class="fstep"><div class="lab">Supreme Choice<small>12 keywords</small></div><div class="fbar"><i style="background:#F0A93B;--pw:1%" data-w="1"></i></div><div class="pct">21</div></div>
+        <div class="fnote">Traffic and keyword counts from the same clickstream dataset for all three domains. Freeway Insurance and Veronica's Insurance returned no data in this dataset and are excluded.</div>
       </div>
     </section>
 
     <section class="block" id="s2">
-      <div class="bhead"><span class="ix">02</span><div><h2>Clusters and intent</h2><p>Search intent mix and monthly volume by cluster</p></div></div>
-      <div class="split">
-        <div class="panel">
-          <div class="pt">Intent mix</div>
-          <div class="donut-wrap">
-            <div class="donut">
-              <svg viewBox="0 0 42 42" width="180" height="180">
-                <circle cx="21" cy="21" r="15.915" fill="none" stroke="#EFF2F7" stroke-width="6"></circle>
-<circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="#057BE5" stroke-width="6" stroke-dasharray="0 100" data-dash="50.0" transform="rotate(-90 21 21)"></circle>
-<circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="#2D90EE" stroke-width="6" stroke-dasharray="0 100" data-dash="20.0" data-offset="50.0" transform="rotate(-90 21 21)"></circle>
-<circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="#0fae8f" stroke-width="6" stroke-dasharray="0 100" data-dash="16.7" data-offset="70.0" transform="rotate(-90 21 21)"></circle>
-<circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="#F0A93B" stroke-width="6" stroke-dasharray="0 100" data-dash="11.7" data-offset="86.7" transform="rotate(-90 21 21)"></circle>
-<circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="#6A7482" stroke-width="6" stroke-dasharray="0 100" data-dash="1.6" data-offset="98.4" transform="rotate(-90 21 21)"></circle>
-              </svg>
-              <div class="center"><div class="n">60</div><div class="l">keywords</div></div>
-            </div>
-            <div class="legend">
-<div class="li"><span class="sw" style="background:#057BE5"></span><span class="nm">Commercial</span><span class="vl">30</span></div>
-<div class="li"><span class="sw" style="background:#2D90EE"></span><span class="nm">Informational</span><span class="vl">12</span></div>
-<div class="li"><span class="sw" style="background:#0fae8f"></span><span class="nm">Local</span><span class="vl">10</span></div>
-<div class="li"><span class="sw" style="background:#F0A93B"></span><span class="nm">Transactional</span><span class="vl">7</span></div>
-<div class="li"><span class="sw" style="background:#6A7482"></span><span class="nm">Navigational</span><span class="vl">1</span></div>
-            </div>
-          </div>
-        </div>
-        <div class="panel">
-          <table class="ltable">
-            <thead><tr><th>Cluster</th><th class="r">Searches/mo</th><th class="r">Measured</th><th>Top term</th></tr></thead>
-            <tbody>
-<tr>
-<td><div class="nm"><span class="bd" style="background:#057BE5"></span>Local Agency Searches</div></td>
-<td class="r"><span class="big">49,650</span></td>
-<td class="r"><span class="big">3/6</span></td>
-<td><div class="sub">insurance agent near me &middot; 49,500/mo</div></td>
-</tr>
-<tr>
-<td><div class="nm"><span class="bd" style="background:#057BE5"></span>SR-22 and Filing Requirements</div></td>
-<td class="r"><span class="big">5,370</span></td>
-<td class="r"><span class="big">5/6</span></td>
-<td><div class="sub">what is sr22 insurance &middot; 4,400/mo</div></td>
-</tr>
-<tr>
-<td><div class="nm"><span class="bd" style="background:#057BE5"></span>DUI and License Issues</div><span class="tag blue">Publish first</span></td>
-<td class="r"><span class="big">4,460</span></td>
-<td class="r"><span class="big">3/6</span></td>
-<td><div class="sub">car insurance without drivers license &middot; 4,400/mo</div></td>
-</tr>
-<tr>
-<td><div class="nm"><span class="bd" style="background:#057BE5"></span>Affordable Non-Standard Auto</div><span class="tag blue">Publish first</span></td>
-<td class="r"><span class="big">4,260</span></td>
-<td class="r"><span class="big">3/6</span></td>
-<td><div class="sub">low down payment car insurance &middot; 2,400/mo</div></td>
-</tr>
-<tr>
-<td><div class="nm"><span class="bd" style="background:#057BE5"></span>Quotes and Same-Day Coverage</div></td>
-<td class="r"><span class="big">2,850</span></td>
-<td class="r"><span class="big">4/6</span></td>
-<td><div class="sub">home insurance quote california &middot; 2,400/mo</div></td>
-</tr>
-<tr>
-<td><div class="nm"><span class="bd" style="background:#057BE5"></span>Home Insurance Challenges</div><span class="tag blue">Publish first</span></td>
-<td class="r"><span class="big">1,920</span></td>
-<td class="r"><span class="big">2/6</span></td>
-<td><div class="sub">california fair plan insurance &middot; 1,900/mo</div></td>
-</tr>
-<tr>
-<td><div class="nm"><span class="bd" style="background:#057BE5"></span>High-Risk Driver Coverage</div></td>
-<td class="r"><span class="big">1,900</span></td>
-<td class="r"><span class="big">4/6</span></td>
-<td><div class="sub">car insurance with bad driving record &middot; 1,000/mo</div></td>
-</tr>
-<tr>
-<td><div class="nm"><span class="bd" style="background:#057BE5"></span>Life Events and Credit Challenges</div></td>
-<td class="r"><span class="big">1,460</span></td>
-<td class="r"><span class="big">4/6</span></td>
-<td><div class="sub">car insurance with bad credit &middot; 1,300/mo</div></td>
-</tr>
-<tr>
-<td><div class="nm"><span class="bd" style="background:#057BE5"></span>Understanding Non-Standard Insurance</div></td>
-<td class="r"><span class="big">1,420</span></td>
-<td class="r"><span class="big">3/6</span></td>
-<td><div class="sub">what does an insurance broker do &middot; 1,300/mo</div></td>
-</tr>
-<tr>
-<td><div class="nm"><span class="bd" style="background:#057BE5"></span>Lapsed and First-Time Coverage</div></td>
-<td class="r"><span class="big">160</span></td>
-<td class="r"><span class="big">3/6</span></td>
-<td><div class="sub">penalty for driving without insurance california &middot; 110/mo</div></td>
-</tr>
-            </tbody>
-          </table>
-        </div>
+      <div class="bhead"><span class="ix">02</span><div><h2>Audit findings</h2><p>13 findings · homepage, line-of-business pages, robots.txt, sitemap</p></div></div>
+      <div class="panel">
+      <table class="ltable">
+        <thead><tr><th style="width:26%;">Finding</th><th style="width:11%;">Severity</th><th style="width:33%;">Evidence</th><th>Fix</th></tr></thead>
+        <tbody>
+          <tr><td><span class="nm">No non-branded visibility</span></td><td><span class="tag red">Critical</span></td><td><div class="sub">12 top-30 keywords; every one is the agency name or street address. Zero rankings for any product, problem, or geo query.</div></td><td><div class="sub">Addressed by the full plan in sections 03–05.</div></td></tr>
+          <tr><td><span class="nm">Stock template page copy</span></td><td><span class="tag red">Critical</span></td><td><div class="sub">Every line-of-business page carries the website platform's stock insurance-library text, shared verbatim with other agency sites on the same platform. No page names Rancho Cucamonga or any target keyword in its body.</div></td><td><div class="sub">Rewrite core pages with original, locally specific copy (steps 3 and 8).</div></td></tr>
+          <tr><td><span class="nm">No pages for non-standard queries</span></td><td><span class="tag red">Critical</span></td><td><div class="sub">No page targets SR-22, DUI, suspended license, no-SSN/ITIN, lapse, or FAIR Plan queries — 22,950 measured monthly searches.</div></td><td><div class="sub">Build the pages mapped in section 04.</div></td></tr>
+          <tr><td><span class="nm">Homepage title tag</span></td><td><span class="tag amber">High</span></td><td><div class="sub">98 characters; brand name appears twice; no city term. Google displays ~60 characters.</div></td><td><div class="sub">Replace with the 69-character title in step 1.</div></td></tr>
+          <tr><td><span class="nm">One meta description site-wide</span></td><td><span class="tag amber">High</span></td><td><div class="sub">The same 454-character description is reused on every page (limit ~160).</div></td><td><div class="sub">Unique descriptions per page (steps 2–3).</div></td></tr>
+          <tr><td><span class="nm">Inner page titles</span></td><td><span class="tag amber">High</span></td><td><div class="sub">Templates like <span class="mono">Auto Insurance Home</span> — no brand, city, or qualifying keyword.</div></td><td><div class="sub">Retitle six core pages (step 3).</div></td></tr>
+          <tr><td><span class="nm">Homepage copy embedded in image</span></td><td><span class="tag amber">High</span></td><td><div class="sub">The homepage's main content block renders as an image; the text in it is invisible to search engines.</div></td><td><div class="sub">Re-enter the copy as HTML text (step 4).</div></td></tr>
+          <tr><td><span class="nm">AI crawlers blocked</span></td><td><span class="tag blue">Medium</span></td><td><div class="sub">robots.txt disallows GPTBot, OAI-SearchBot, ChatGPT-User, and Amazonbot — the site cannot appear in ChatGPT or other AI search answers.</div></td><td><div class="sub">Remove the four blocks (step 5).</div></td></tr>
+          <tr><td><span class="nm">No structured data detected</span></td><td><span class="tag blue">Medium</span></td><td><div class="sub">No InsuranceAgency / LocalBusiness schema found in fetched markup on the pages checked.</div></td><td><div class="sub">Add the JSON-LD block in step 7.</div></td></tr>
+          <tr><td><span class="nm">Spanish version behind a URL parameter</span></td><td><span class="tag blue">Medium</span></td><td><div class="sub">Language switch uses <span class="mono">language.aspx?language=2058</span>; no hreflang tags; Spanish pages not independently indexable.</div></td><td><div class="sub">Platform-dependent; log with the website vendor (section 05, later phase).</div></td></tr>
+          <tr><td><span class="nm">Crawl weighted to utility pages</span></td><td><span class="tag blue">Medium</span></td><td><div class="sub">A–Z glossary (26 pages) plus 60+ service-form pages outnumber content pages; most crawlable URLs have no search value.</div></td><td><div class="sub">Deprioritize in sitemap once content pages exist; no removals required.</div></td></tr>
+          <tr><td><span class="nm">Meta keywords tag in use</span></td><td><span class="tag gray">Low</span></td><td><div class="sub">Obsolete tag present on all pages; ignored by Google.</div></td><td><div class="sub">Remove when editing page properties.</div></td></tr>
+          <tr><td><span class="nm">Sitemap not referenced in robots.txt</span></td><td><span class="tag gray">Low</span></td><td><div class="sub"><span class="mono">sitemap.xml</span> exists but robots.txt carries no Sitemap line.</div></td><td><div class="sub">One-line addition (step 5).</div></td></tr>
+        </tbody>
+      </table>
       </div>
     </section>
 
     <section class="block" id="s3">
-      <div class="bhead"><span class="ix">03</span><div><h2>Top opportunities</h2><p>US monthly searches &middot; bar scale capped at 4,400 &middot; right column is CPC</p></div></div>
-      <div class="fpanel">
-<div class="fstep"><div class="lab">what is sr22 insurance<small>SR-22 and Filing Requirements</small></div><div class="fbar"><i style="background:#057BE5" data-w="100">4,400</i></div><div class="pct">$2.48</div></div>
-<div class="fstep"><div class="lab">car insurance without drivers license<small>DUI and License Issues</small></div><div class="fbar"><i style="background:#1373d0" data-w="100">4,400</i></div><div class="pct">$16.90</div></div>
-<div class="fstep"><div class="lab">low down payment car insurance<small>Affordable Non-Standard Auto</small></div><div class="fbar"><i style="background:#2D90EE" data-w="55">2,400</i></div><div class="pct">$23.19</div></div>
-<div class="fstep"><div class="lab">home insurance quote california<small>Quotes and Same-Day Coverage</small></div><div class="fbar"><i style="background:#3a92e0" data-w="55">2,400</i></div><div class="pct">$14.65</div></div>
-<div class="fstep"><div class="lab">california fair plan insurance<small>Home Insurance Challenges</small></div><div class="fbar"><i style="background:#0c5fb0" data-w="43">1,900</i></div><div class="pct">$3.71</div></div>
-<div class="fstep"><div class="lab">cheap liability only car insurance<small>Affordable Non-Standard Auto</small></div><div class="fbar"><i style="background:#0a4f94" data-w="36">1,600</i></div><div class="pct">$26.60</div></div>
-<div class="fstep"><div class="lab">car insurance with bad credit<small>Life Events and Credit Challenges</small></div><div class="fbar"><i style="background:#0a3a6b" data-w="30">1,300</i></div><div class="pct">$3.37</div></div>
-<div class="fstep"><div class="lab">what does an insurance broker do<small>Understanding Non-Standard Insurance</small></div><div class="fbar"><i style="background:#308ED6" data-w="30">1,300</i></div><div class="pct">$0.68</div></div>
-<div class="fstep"><div class="lab">car insurance with bad driving record<small>High-Risk Driver Coverage</small></div><div class="fbar"><i style="background:#57a6e8" data-w="23">1,000</i></div><div class="pct">$21.50</div></div>
-<div class="fstep"><div class="lab">cheap sr22 insurance california<small>SR-22 and Filing Requirements</small></div><div class="fbar"><i style="background:#9cc4ec" data-w="16">720</i></div><div class="pct">$10.23</div></div>
-        <div class="fnote"><b>insurance agent near me</b> carries 49,500 US monthly searches at $10.00 CPC and sits in the Local Agency Searches cluster; it is charted separately from this scale. Volumes are US national; city-level terms typically report low or no volume in Google Keyword Planner.</div>
+      <div class="bhead"><span class="ix">03</span><div><h2>Recommended keywords</h2><p>60-keyword target set · volume and cost-per-click from Google Keyword Planner + clickstream, July 2026</p></div></div>
+      <div class="split">
+        <div class="panel">
+          <div class="pt">Search volume by cluster</div>
+          <div class="donut-wrap">
+            <div class="donut">
+              <svg viewBox="0 0 42 42" width="180" height="180">
+                <circle cx="21" cy="21" r="15.915" fill="none" stroke="#EFF2F7" stroke-width="6"></circle>
+                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="#057BE5" stroke-width="6" stroke-dasharray="0 100" data-dash="23.4" transform="rotate(-90 21 21)"></circle>
+                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="#2D90EE" stroke-width="6" stroke-dasharray="0 100" data-dash="19.4" data-offset="23.4" transform="rotate(-90 21 21)"></circle>
+                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="#9cc4ec" stroke-width="6" stroke-dasharray="0 100" data-dash="16.4" data-offset="42.8" transform="rotate(-90 21 21)"></circle>
+                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="#0a3a6b" stroke-width="6" stroke-dasharray="0 100" data-dash="10.2" data-offset="59.2" transform="rotate(-90 21 21)"></circle>
+                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="#F0A93B" stroke-width="6" stroke-dasharray="0 100" data-dash="8.4" data-offset="69.4" transform="rotate(-90 21 21)"></circle>
+                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="#0c5fb0" stroke-width="6" stroke-dasharray="0 100" data-dash="8.3" data-offset="77.8" transform="rotate(-90 21 21)"></circle>
+                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="#3BEECA" stroke-width="6" stroke-dasharray="0 100" data-dash="6.4" data-offset="86.1" transform="rotate(-90 21 21)"></circle>
+                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="#6A7482" stroke-width="6" stroke-dasharray="0 100" data-dash="6.2" data-offset="92.5" transform="rotate(-90 21 21)"></circle>
+                <circle class="seg" cx="21" cy="21" r="15.915" fill="none" stroke="#E2E8F0" stroke-width="6" stroke-dasharray="0 100" data-dash="1.3" data-offset="98.7" transform="rotate(-90 21 21)"></circle>
+              </svg>
+              <div class="center"><div class="n">22,950</div><div class="l">searches / mo<br>target set</div></div>
+            </div>
+            <div class="legend">
+              <div class="li"><span class="sw" style="background:#057BE5"></span><span class="nm">SR-22 &amp; filings</span><span class="vl">5,370</span></div>
+              <div class="li"><span class="sw" style="background:#2D90EE"></span><span class="nm">DUI &amp; license issues</span><span class="vl">4,460</span></div>
+              <div class="li"><span class="sw" style="background:#9cc4ec"></span><span class="nm">Payment-flexible coverage</span><span class="vl">3,760</span></div>
+              <div class="li"><span class="sw" style="background:#0a3a6b"></span><span class="nm">Same-day &amp; quotes</span><span class="vl">2,350</span></div>
+              <div class="li"><span class="sw" style="background:#F0A93B"></span><span class="nm">Home insurance challenges</span><span class="vl">1,920</span></div>
+              <div class="li"><span class="sw" style="background:#0c5fb0"></span><span class="nm">High-risk driver record</span><span class="vl">1,900</span></div>
+              <div class="li"><span class="sw" style="background:#3BEECA"></span><span class="nm">Credit &amp; life events</span><span class="vl">1,460</span></div>
+              <div class="li"><span class="sw" style="background:#6A7482"></span><span class="nm">Education queries</span><span class="vl">1,420</span></div>
+              <div class="li"><span class="sw" style="background:#E2E8F0"></span><span class="nm">Lapse &amp; local long-tail</span><span class="vl">310</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="pt">Tier 1 — primary page targets</div>
+          <table class="ltable">
+            <thead><tr><th>Keyword</th><th class="r">Vol/mo</th><th class="r">CPC</th><th>Intent</th><th>Target page</th></tr></thead>
+            <tbody>
+              <tr><td><span class="nm">what is sr22 insurance</span><div class="kwbar"><div class="tr"><i data-w="100" style="--pw:100%"></i></div></div></td><td class="r">4,400</td><td class="r">$2.48</td><td><span class="tag gray">Info</span></td><td><div class="sub">New — SR-22 hub</div></td></tr>
+              <tr><td><span class="nm">car insurance without drivers license</span><div class="kwbar"><div class="tr"><i data-w="100" style="--pw:100%"></i></div></div></td><td class="r">4,400</td><td class="r">$17.68</td><td><span class="tag blue">Comm.</span></td><td><div class="sub">New — unlicensed-driver page</div></td></tr>
+              <tr><td><span class="nm">low down payment car insurance</span><div class="kwbar"><div class="tr"><i data-w="43" style="--pw:43%"></i></div></div></td><td class="r">1,900</td><td class="r">$24.47</td><td><span class="tag blue">Comm.</span></td><td><div class="sub">New — payment options page</div></td></tr>
+              <tr><td><span class="nm">california fair plan insurance</span><div class="kwbar"><div class="tr"><i data-w="43" style="--pw:43%"></i></div></div></td><td class="r">1,900</td><td class="r">$3.71</td><td><span class="tag gray">Info</span></td><td><div class="sub">New — FAIR Plan page</div></td></tr>
+              <tr><td><span class="nm">home insurance quote california</span><div class="kwbar"><div class="tr"><i data-w="43" style="--pw:43%"></i></div></div></td><td class="r">1,900</td><td class="r">$14.88</td><td><span class="tag mint">Trans.</span></td><td><div class="sub">Homeowners page rewrite</div></td></tr>
+              <tr><td><span class="nm">cheap liability only car insurance</span><div class="kwbar"><div class="tr"><i data-w="36" style="--pw:36%"></i></div></div></td><td class="r">1,600</td><td class="r">$26.60</td><td><span class="tag blue">Comm.</span></td><td><div class="sub">New — liability-only page</div></td></tr>
+              <tr><td><span class="nm">car insurance with bad credit</span><div class="kwbar"><div class="tr"><i data-w="30" style="--pw:30%"></i></div></div></td><td class="r">1,300</td><td class="r">$3.37</td><td><span class="tag blue">Comm.</span></td><td><div class="sub">New — credit &amp; life events page</div></td></tr>
+              <tr><td><span class="nm">car insurance with bad driving record</span><div class="kwbar"><div class="tr"><i data-w="23" style="--pw:23%"></i></div></div></td><td class="r">1,000</td><td class="r">$21.50</td><td><span class="tag blue">Comm.</span></td><td><div class="sub">New — high-risk driver page</div></td></tr>
+              <tr><td><span class="nm">cheap sr22 insurance california</span><div class="kwbar"><div class="tr"><i data-w="16" style="--pw:16%"></i></div></div></td><td class="r">720</td><td class="r">$13.45</td><td><span class="tag blue">Comm.</span></td><td><div class="sub">SR-22 hub</div></td></tr>
+              <tr><td><span class="nm">car insurance with speeding tickets</span><div class="kwbar"><div class="tr"><i data-w="13" style="--pw:13%"></i></div></div></td><td class="r">590</td><td class="r">$13.60</td><td><span class="tag blue">Comm.</span></td><td><div class="sub">High-risk driver page</div></td></tr>
+              <tr><td><span class="nm">auto insurance rancho cucamonga</span><div class="kwbar"><div class="tr"><i data-w="3" style="--pw:3%"></i></div></div></td><td class="r">140</td><td class="r">$7.57</td><td><span class="tag amber">Local</span></td><td><div class="sub">Auto page rewrite</div></td></tr>
+              <tr><td><span class="nm">insurance agent near me</span></td><td class="r">49,500</td><td class="r">$10.00</td><td><span class="tag amber">Local</span></td><td><div class="sub">Google Business Profile — served by proximity, not site pages</div></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="panel" style="margin-top:18px;">
+        <div class="pt">Tier 2 — supporting keywords, folded into the pages above</div>
+        <table class="ltable">
+          <thead><tr><th>Keyword</th><th class="r">Vol/mo</th><th>Cluster</th><th>Keyword</th><th class="r">Vol/mo</th><th>Cluster</th></tr></thead>
+          <tbody>
+            <tr><td><span class="nm">what does an insurance broker do</span></td><td class="r">1,300</td><td><div class="sub">Education</div></td><td><span class="nm">penalty for driving without insurance california</span></td><td class="r">110</td><td><div class="sub">Lapse</div></td></tr>
+            <tr><td><span class="nm">affordable high risk auto insurance</span></td><td class="r">260</td><td><div class="sub">Payment-flexible</div></td><td><span class="nm">what is non standard auto insurance</span></td><td class="r">110</td><td><div class="sub">Education</div></td></tr>
+            <tr><td><span class="nm">buy car insurance online now</span></td><td class="r">210</td><td><div class="sub">Same-day</div></td><td><span class="nm">non owner sr22 insurance california</span></td><td class="r">90</td><td><div class="sub">SR-22</div></td></tr>
+            <tr><td><span class="nm">high risk auto insurance california</span></td><td class="r">170</td><td><div class="sub">High-risk driver</div></td><td><span class="nm">buy sr22 insurance online</span></td><td class="r">90</td><td><div class="sub">SR-22</div></td></tr>
+            <tr><td><span class="nm">same day car insurance california</span></td><td class="r">170</td><td><div class="sub">Same-day</div></td><td><span class="nm">sr22 requirements california</span></td><td class="r">70</td><td><div class="sub">SR-22</div></td></tr>
+            <tr><td><span class="nm">insurance for drivers with points</span></td><td class="r">140</td><td><div class="sub">High-risk driver</div></td><td><span class="nm">instant proof of insurance</span></td><td class="r">70</td><td><div class="sub">Same-day</div></td></tr>
+            <tr><td><span class="nm">auto insurance without social security number</span></td><td class="r">140</td><td><div class="sub">Credit &amp; life events</div></td><td><span class="nm">best insurance for dui drivers</span></td><td class="r">50</td><td><div class="sub">DUI</div></td></tr>
+            <tr><td><span class="nm">how to reinstate car insurance</span></td><td class="r">40</td><td><div class="sub">Lapse</div></td><td><span class="nm">high risk homeowners insurance california</span></td><td class="r">20</td><td><div class="sub">Home challenges</div></td></tr>
+          </tbody>
+        </table>
+        <div class="fnote"><b>Tier 3 — long-tail set (under 10 measured searches/mo each):</b> sr22 insurance rancho cucamonga · dui insurance rancho cucamonga · cheap car insurance rancho cucamonga · car insurance quote rancho cucamonga · mobile home insurance rancho cucamonga · home insurance rancho cucamonga · insurance with suspended license california · car insurance after dui california · car insurance after multiple accidents · car insurance with no prior coverage · auto insurance after lapse in coverage · first time car insurance california · car insurance after cancellation · car insurance monthly payment plans · no deposit car insurance california · home insurance after non renewal · home insurance with prior claims · fire insurance high risk areas california · insurance with foreign drivers license · car insurance for new immigrants · senior driver insurance california · car insurance after bankruptcy · why was my car insurance cancelled · high risk driver meaning · how to lower high risk insurance · do insurance points go away · how to get insurance after dui · high risk insurance agency near me · start auto insurance policy today. These carry low individual volume but map directly to the clusters above; each belongs as a section or FAQ inside its cluster page rather than a standalone page.</div>
       </div>
     </section>
 
     <section class="block" id="s4">
-      <div class="bhead"><span class="ix">04</span><div><h2>Recommendations</h2></div></div>
-      <div class="plan">
-        <div class="pstep"><div class="num">1</div><div><div class="h">Publish the DUI and License Issues cluster first</div><div class="b">car insurance without drivers license carries 4,400 US monthly searches at a $16.90 CPC, the highest-volume commercial term in the set. We publish the six cluster pages together and interlink them, with the SR-22 pages (5,370 searches/mo across the cluster) linked from each.</div></div></div>
-        <div class="pstep"><div class="num">2</div><div><div class="h">Pair the affordability pages with the quote pages</div><div class="b">low down payment car insurance (2,400/mo, $23.19 CPC) and cheap liability only car insurance (1,600/mo, $26.60 CPC) carry the two highest CPCs among volume terms. Each affordability page links to a quote-intent page from the Quotes and Same-Day Coverage cluster (2,850/mo combined).</div></div></div>
-        <div class="pstep"><div class="num">3</div><div><div class="h">Publish the Home Insurance Challenges cluster</div><div class="b">california fair plan insurance reports 1,900 monthly searches at $3.71. The cluster covers non-renewal, prior claims, brush-zone fire coverage, and mobile homes; all six pages target California-specific home searches.</div></div></div>
-        <div class="pstep"><div class="num">4</div><div><div class="h">Publish the six local pages with consistent listing data</div><div class="b">insurance agent near me carries 49,500 US monthly searches; near-me results resolve through local signals. We publish the six Local Agency Searches pages with name, address, and phone matching the Google Business Profile. Suggested cadence:</div>
-          <div class="cad"><div class="c"><div class="w">Phase 1</div><div class="n">18 pages</div><div class="s">DUI &middot; SR-22 &middot; Affordability</div></div><div class="c"><div class="w">Phase 2</div><div class="n">18 pages</div><div class="s">Home &middot; Local &middot; Quotes</div></div><div class="c"><div class="w">Phase 3</div><div class="n">24 pages</div><div class="s">Remaining four clusters</div></div></div>
-        </div></div>
+      <div class="bhead"><span class="ix">04</span><div><h2>Content gaps</h2><p>Pages that do not exist today, mapped to the keyword clusters</p></div></div>
+      <div class="panel">
+        <table class="ltable">
+          <thead><tr><th>Page to create</th><th class="r">Cluster vol/mo</th><th style="width:38%;">Covers</th><th>Priority</th><th>Effort</th></tr></thead>
+          <tbody>
+            <tr><td><span class="nm">SR-22 hub page</span></td><td class="r">5,370</td><td><div class="sub">what is sr22 · cheap sr22 california · non-owner sr22 · sr22 requirements · buy sr22 online · sr22 rancho cucamonga</div></td><td><span class="tag red">1</span></td><td><div class="sub">Half day</div></td></tr>
+            <tr><td><span class="nm">Unlicensed &amp; suspended-license drivers</span></td><td class="r">4,460</td><td><div class="sub">car insurance without drivers license · suspended license california · after DUI · best insurance for dui drivers</div></td><td><span class="tag red">2</span></td><td><div class="sub">Half day</div></td></tr>
+            <tr><td><span class="nm">Payment options page</span></td><td class="r">3,760</td><td><div class="sub">low down payment · cheap liability only · affordable high risk · monthly payment plans · no deposit california</div></td><td><span class="tag amber">3</span></td><td><div class="sub">Half day</div></td></tr>
+            <tr><td><span class="nm">Same-day coverage page</span></td><td class="r">2,350</td><td><div class="sub">same day california · buy online now · instant proof of insurance · start policy today (+ home quote CTA)</div></td><td><span class="tag amber">4</span></td><td><div class="sub">Quick — 1-2 hrs</div></td></tr>
+            <tr><td><span class="nm">CA FAIR Plan &amp; hard-to-place homes</span></td><td class="r">1,920</td><td><div class="sub">california fair plan · high-risk homeowners · non-renewal · prior claims · fire insurance high-risk areas</div></td><td><span class="tag amber">5</span></td><td><div class="sub">Half day</div></td></tr>
+            <tr><td><span class="nm">High-risk driving record page</span></td><td class="r">1,900</td><td><div class="sub">bad driving record · speeding tickets · points · multiple accidents · high risk auto california</div></td><td><span class="tag blue">6</span></td><td><div class="sub">Half day</div></td></tr>
+            <tr><td><span class="nm">No-SSN / ITIN &amp; new-arrival drivers</span></td><td class="r">1,460</td><td><div class="sub">no social security number · foreign license · new immigrants · bad credit · after bankruptcy — pairs with the Spanish-language item in section 05</div></td><td><span class="tag blue">7</span></td><td><div class="sub">Half day</div></td></tr>
+            <tr><td><span class="nm">Education articles (2)</span></td><td class="r">1,420</td><td><div class="sub">what does an insurance broker do · what is non-standard auto insurance · why was my insurance cancelled</div></td><td><span class="tag gray">8</span></td><td><div class="sub">1-2 hrs each</div></td></tr>
+          </tbody>
+        </table>
+        <div class="fnote">Each page: 700+ words of original copy, the city and service area named in body text, one quote form or click-to-call above the fold, and FAQ sections drawn from the Tier 3 long-tail list. Cluster volumes sum to 22,640; the remaining 310/mo (lapse + local long-tail) folds into these pages as FAQ items.</div>
       </div>
     </section>
 
     <section class="block" id="s5" style="margin-bottom:0;">
-      <div class="bhead"><span class="ix">05</span><div><h2>Full keyword set</h2><p>All 60 keywords by cluster &middot; US monthly searches</p></div></div>
-      <div class="kwgrid">
-<div class="kwpanel"><div class="kwh">Local Agency Searches<span class="kwt">49,650/mo</span></div><div class="kwli"><span class="kw">insurance agent near me</span><span class="kv">49,500</span></div>
-<div class="kwli"><span class="kw">auto insurance rancho cucamonga</span><span class="kv">140</span></div>
-<div class="kwli"><span class="kw">home insurance rancho cucamonga</span><span class="kv">10</span></div>
-<div class="kwli"><span class="kw">independent insurance agency rancho cucamonga</span><span class="kv">&mdash;</span></div>
-<div class="kwli"><span class="kw">insurance broker rancho cucamonga</span><span class="kv">&mdash;</span></div>
-<div class="kwli"><span class="kw">supreme choice insurance rancho cucamonga</span><span class="kv">&mdash;</span></div>
-</div>
-<div class="kwpanel"><div class="kwh">SR-22 and Filing Requirements<span class="kwt">5,370/mo</span></div><div class="kwli"><span class="kw">what is sr22 insurance</span><span class="kv">4,400</span></div>
-<div class="kwli"><span class="kw">cheap sr22 insurance california</span><span class="kv">720</span></div>
-<div class="kwli"><span class="kw">non owner sr22 insurance california</span><span class="kv">90</span></div>
-<div class="kwli"><span class="kw">buy sr22 insurance online</span><span class="kv">90</span></div>
-<div class="kwli"><span class="kw">sr22 requirements california</span><span class="kv">70</span></div>
-<div class="kwli"><span class="kw">sr22 insurance rancho cucamonga</span><span class="kv">&mdash;</span></div>
-</div>
-<div class="kwpanel"><div class="kwh">DUI and License Issues<span class="kwt">4,460/mo</span></div><div class="kwli"><span class="kw">car insurance without drivers license</span><span class="kv">4,400</span></div>
-<div class="kwli"><span class="kw">best insurance for dui drivers</span><span class="kv">50</span></div>
-<div class="kwli"><span class="kw">car insurance after dui california</span><span class="kv">10</span></div>
-<div class="kwli"><span class="kw">dui insurance rancho cucamonga</span><span class="kv">&mdash;</span></div>
-<div class="kwli"><span class="kw">insurance with suspended license california</span><span class="kv">&mdash;</span></div>
-<div class="kwli"><span class="kw">how to get insurance after dui</span><span class="kv">&mdash;</span></div>
-</div>
-<div class="kwpanel"><div class="kwh">Affordable Non-Standard Auto<span class="kwt">4,260/mo</span></div><div class="kwli"><span class="kw">low down payment car insurance</span><span class="kv">2,400</span></div>
-<div class="kwli"><span class="kw">cheap liability only car insurance</span><span class="kv">1,600</span></div>
-<div class="kwli"><span class="kw">affordable high risk auto insurance</span><span class="kv">260</span></div>
-<div class="kwli"><span class="kw">cheap car insurance rancho cucamonga</span><span class="kv">&mdash;</span></div>
-<div class="kwli"><span class="kw">car insurance monthly payment plans</span><span class="kv">&mdash;</span></div>
-<div class="kwli"><span class="kw">no deposit car insurance california</span><span class="kv">&mdash;</span></div>
-</div>
-<div class="kwpanel"><div class="kwh">Quotes and Same-Day Coverage<span class="kwt">2,850/mo</span></div><div class="kwli"><span class="kw">home insurance quote california</span><span class="kv">2,400</span></div>
-<div class="kwli"><span class="kw">buy car insurance online now</span><span class="kv">210</span></div>
-<div class="kwli"><span class="kw">same day car insurance california</span><span class="kv">170</span></div>
-<div class="kwli"><span class="kw">instant proof of insurance</span><span class="kv">70</span></div>
-<div class="kwli"><span class="kw">car insurance quote rancho cucamonga</span><span class="kv">&mdash;</span></div>
-<div class="kwli"><span class="kw">start auto insurance policy today</span><span class="kv">&mdash;</span></div>
-</div>
-<div class="kwpanel"><div class="kwh">Home Insurance Challenges<span class="kwt">1,920/mo</span></div><div class="kwli"><span class="kw">california fair plan insurance</span><span class="kv">1,900</span></div>
-<div class="kwli"><span class="kw">high risk homeowners insurance california</span><span class="kv">20</span></div>
-<div class="kwli"><span class="kw">home insurance after non renewal</span><span class="kv">&mdash;</span></div>
-<div class="kwli"><span class="kw">home insurance with prior claims</span><span class="kv">&mdash;</span></div>
-<div class="kwli"><span class="kw">fire insurance high risk areas california</span><span class="kv">&mdash;</span></div>
-<div class="kwli"><span class="kw">mobile home insurance rancho cucamonga</span><span class="kv">&mdash;</span></div>
-</div>
-<div class="kwpanel"><div class="kwh">High-Risk Driver Coverage<span class="kwt">1,900/mo</span></div><div class="kwli"><span class="kw">car insurance with bad driving record</span><span class="kv">1,000</span></div>
-<div class="kwli"><span class="kw">car insurance with speeding tickets</span><span class="kv">590</span></div>
-<div class="kwli"><span class="kw">high risk auto insurance california</span><span class="kv">170</span></div>
-<div class="kwli"><span class="kw">insurance for drivers with points</span><span class="kv">140</span></div>
-<div class="kwli"><span class="kw">high risk insurance agency near me</span><span class="kv">&mdash;</span></div>
-<div class="kwli"><span class="kw">car insurance after multiple accidents</span><span class="kv">&mdash;</span></div>
-</div>
-<div class="kwpanel"><div class="kwh">Life Events and Credit Challenges<span class="kwt">1,460/mo</span></div><div class="kwli"><span class="kw">car insurance with bad credit</span><span class="kv">1,300</span></div>
-<div class="kwli"><span class="kw">auto insurance without social security number</span><span class="kv">140</span></div>
-<div class="kwli"><span class="kw">car insurance after bankruptcy</span><span class="kv">10</span></div>
-<div class="kwli"><span class="kw">car insurance for new immigrants</span><span class="kv">10</span></div>
-<div class="kwli"><span class="kw">insurance with foreign drivers license</span><span class="kv">&mdash;</span></div>
-<div class="kwli"><span class="kw">senior driver insurance california</span><span class="kv">&mdash;</span></div>
-</div>
-<div class="kwpanel"><div class="kwh">Understanding Non-Standard Insurance<span class="kwt">1,420/mo</span></div><div class="kwli"><span class="kw">what does an insurance broker do</span><span class="kv">1,300</span></div>
-<div class="kwli"><span class="kw">what is non standard auto insurance</span><span class="kv">110</span></div>
-<div class="kwli"><span class="kw">why was my car insurance cancelled</span><span class="kv">10</span></div>
-<div class="kwli"><span class="kw">high risk driver meaning</span><span class="kv">&mdash;</span></div>
-<div class="kwli"><span class="kw">how to lower high risk insurance</span><span class="kv">&mdash;</span></div>
-<div class="kwli"><span class="kw">do insurance points go away</span><span class="kv">&mdash;</span></div>
-</div>
-<div class="kwpanel"><div class="kwh">Lapsed and First-Time Coverage<span class="kwt">160/mo</span></div><div class="kwli"><span class="kw">penalty for driving without insurance california</span><span class="kv">110</span></div>
-<div class="kwli"><span class="kw">how to reinstate car insurance</span><span class="kv">40</span></div>
-<div class="kwli"><span class="kw">car insurance after cancellation</span><span class="kv">10</span></div>
-<div class="kwli"><span class="kw">car insurance with no prior coverage</span><span class="kv">&mdash;</span></div>
-<div class="kwli"><span class="kw">auto insurance after lapse in coverage</span><span class="kv">&mdash;</span></div>
-<div class="kwli"><span class="kw">first time car insurance california</span><span class="kv">&mdash;</span></div>
-</div>
+      <div class="bhead"><span class="ix">05</span><div><h2>Recommendations</h2><p>Quick wins first — all achievable in the website platform's admin without a developer</p></div></div>
+      <div class="plan">
+        <div class="pstep"><div class="num">1</div><div style="flex:1;"><div class="h">Replace the homepage title tag</div><div class="meta">Website admin → page properties · 10 min</div><div class="b">Current title is 98 characters with the brand name twice; Google displays ~60. Replace with:</div>
+          <div class="code">Auto, Home &amp; SR-22 Insurance in Rancho Cucamonga, CA | Supreme Choice <span class="cm">(69 chars)</span></div>
+        </div></div>
+        <div class="pstep"><div class="num">2</div><div style="flex:1;"><div class="h">Replace the homepage meta description</div><div class="meta">Website admin → page properties · 10 min</div><div class="b">Current description is 454 characters and reused on every page. Homepage replacement:</div>
+          <div class="code">Independent insurance agency in Rancho Cucamonga comparing top carriers for auto, home, SR-22, and high-risk coverage. Free quotes: 909-587-4223. <span class="cm">(145 chars)</span></div>
+        </div></div>
+        <div class="pstep"><div class="num">3</div><div style="flex:1;"><div class="h">Retitle the six core line-of-business pages</div><div class="meta">Website admin → page properties, per page · 45 min</div><div class="b">Each page gets its own title and description; delete the meta-keywords tag while editing. The three highest-traffic pages:</div>
+          <div class="code"><span class="cm">/automobile/ — title:</span>
+Auto Insurance in Rancho Cucamonga: Compare Local Rates | Supreme Choice
+<span class="cm">/automobile/ — description:</span>
+Compare auto insurance rates from multiple carriers with one local call. Drivers across Rancho Cucamonga save when carriers compete. Get a free quote today.
+<span class="cm">/homeowners/ — title:</span>
+Home Insurance in Rancho Cucamonga From Local Experts | Supreme Choice
+<span class="cm">/homeowners/ — description:</span>
+Protect your home with coverage matched to Rancho Cucamonga neighborhoods and wildfire zones. Review options with a local agent and request a quote today.
+<span class="cm">/business/ — title:</span>
+Business &amp; Commercial Insurance in Rancho Cucamonga | Supreme Choice</div>
+          <div class="b">Renters, motorcycle, and RV follow the same pattern: <b>[Line] Insurance in Rancho Cucamonga | Supreme Choice</b> plus a unique 140-160 character description naming the line and the city.</div>
+        </div></div>
+        <div class="pstep"><div class="num">4</div><div style="flex:1;"><div class="h">Re-enter the homepage copy as HTML text</div><div class="meta">Website admin → homepage editor · 30 min</div><div class="b">The homepage's main content block is an image, so its text is invisible to search engines. Re-enter the same copy ("Customer Focused", "Comprehensive Insurance Options", "Bundle and Save") as real text, and name <b>Rancho Cucamonga and the Inland Empire</b> in the first paragraph.</div>
+        </div></div>
+        <div class="pstep"><div class="num">5</div><div style="flex:1;"><div class="h">Fix robots.txt</div><div class="meta">Website admin or vendor ticket · 15 min</div><div class="b">Remove the four AI-crawler blocks and reference the sitemap:</div>
+          <div class="code"><span class="del">User-agent: Amazonbot / GPTBot / ChatGPT-User / OAI-SearchBot → Disallow: /</span>  <span class="cm">(remove all four blocks)</span>
+<span class="add">Sitemap: https://www.supreme-choice.com/sitemap.xml</span>  <span class="cm">(add)</span></div>
+          <div class="b">These blocks keep the agency out of ChatGPT and other AI search answers; removal is one edit.</div>
+        </div></div>
+        <div class="pstep"><div class="num">6</div><div style="flex:1;"><div class="h">Verify Search Console and the Business Profile</div><div class="meta">search.google.com/search-console + google.com/business · 45 min</div><div class="b">Add and verify the domain in Google Search Console, submit sitemap.xml, and request indexing for the homepage and six core pages. Confirm the Google Business Profile is claimed with category <b>Insurance agency</b>, the Jersey Blvd address, 909-587-4223, hours, and photos — "insurance agent near me" (49,500 searches/mo) is answered by the Business Profile, not the website. Run a PageSpeed Insights test on the homepage while there; page-speed lab data was not captured in this audit.</div>
+        </div></div>
+        <div class="pstep"><div class="num">7</div><div style="flex:1;"><div class="h">Add InsuranceAgency structured data</div><div class="meta">Website admin → header/footer scripts · 20 min</div><div class="b">Paste once into the site-wide header:</div>
+          <div class="code">&lt;script type="application/ld+json"&gt;
+{"@context":"https://schema.org","@type":"InsuranceAgency",
+"name":"Supreme Choice Insurance Solutions",
+"url":"https://www.supreme-choice.com/",
+"telephone":"+1-909-587-4223",
+"address":{"@type":"PostalAddress","streetAddress":"10700 Jersey Blvd, Suite 310",
+"addressLocality":"Rancho Cucamonga","addressRegion":"CA","postalCode":"91730"},
+"areaServed":["Rancho Cucamonga","Inland Empire","High Desert","Orange County","Los Angeles County"]}
+&lt;/script&gt;</div>
+        </div></div>
+        <div class="pstep"><div class="num">8</div><div style="flex:1;"><div class="h">Publish the first two cluster pages</div><div class="meta">Next 30 days · half day each</div><div class="b">The SR-22 hub and the unlicensed-driver page cover <b>9,830 monthly searches</b> between them — 43% of the target set — with informational CPCs as low as $2.48 signaling weak content competition. Titles: <b>SR-22 Insurance in Rancho Cucamonga With Fast Filings</b> · <b>Car Insurance Without a Drivers License: Your Options</b>.</div>
+        </div></div>
+        <div class="pstep"><div class="num">9</div><div style="flex:1;"><div class="h">Build out the remaining cluster pages</div><div class="meta">Days 30–90 · two pages per month</div><div class="b">Follow the section 04 priority order: payment options, same-day coverage, FAIR Plan, high-risk record, no-SSN/ITIN, then the two education articles. Interlink every cluster page to its quote form and to the SR-22 hub.</div>
+        </div></div>
+        <div class="pstep"><div class="num">10</div><div style="flex:1;"><div class="h">Spanish-language pages and citations</div><div class="meta">Days 30–90 · vendor ticket + 2 hrs</div><div class="b">Log a vendor ticket for indexable Spanish pages with hreflang (the current ?language= parameter is not independently indexable); the no-SSN/ITIN cluster pairs with Spanish-language search demand in the Inland Empire. Confirm name-address-phone consistency on Yelp, Yellow Pages, and carrier directories.</div>
+        </div></div>
+        <div class="pstep"><div class="num">11</div><div style="flex:1;"><div class="h">Measure monthly</div><div class="meta">Ongoing · 30 min/mo</div><div class="b">Track impressions and clicks by query in Search Console against the 60-keyword set, re-check the competitor benchmark quarterly, and re-run this audit after 90 days.</div>
+        </div></div>
       </div>
     </section>
 
@@ -381,8 +340,8 @@ const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){
     s.setAttribute('stroke-dashoffset', -o);
     s.style.transition='stroke-dasharray 1.1s cubic-bezier(.2,.7,.2,1)';
     requestAnimationFrame(()=>{ s.setAttribute('stroke-dasharray', d+' '+(100-d)); });});
-  io.unobserve(e.target);}});},{threshold:.25});
-document.querySelectorAll('.fpanel,.split').forEach(el=>io.observe(el));
+  io.unobserve(e.target);}});},{threshold:.15});
+document.querySelectorAll('.fpanel,.split,.panel').forEach(el=>io.observe(el));
 </script>
 </body>
 </html>
