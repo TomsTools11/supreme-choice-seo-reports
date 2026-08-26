@@ -4,11 +4,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this repo is
 
-A deliverables folder for client-facing SEO keyword reports, not an application. There is **no build, no test suite, no package manager, and no linter** — nothing to run. Work here means editing content files directly; the site is served as static files straight from the repo root.
+A deliverables folder for client-facing audit reports, not an application. There is **no build, no test suite, no package manager, and no linter** — nothing to run. Work here means editing content files directly; the site is served as static files straight from the repo root.
 
 Client: Supreme Choice Insurance Solutions (contact: John Hunt), Rancho Cucamonga, CA. Reports are produced under GOAL Performance Marketing branding.
 
-Report files are dated `M-D-YY` (`7-19-26` = July 19, 2026) and accumulate as pairs, one pair per research run. Names are hyphenated and URL-safe because they are served directly as paths — never introduce spaces into a filename here.
+Filenames are hyphenated and URL-safe because they are served directly as paths — **never introduce spaces into a filename here**, and update every link if a file is renamed.
 
 ## Deployment
 
@@ -16,37 +16,28 @@ Static site on Vercel, deployed from GitHub (`TomsTools11/supreme-choice-seo-rep
 
 `vercel.json` sets `cleanUrls: false`, so **every internal link must keep its `.html` extension**. Dropping the extension 404s. `.vercelignore` keeps `README.md`, `CLAUDE.md`, and local tooling dirs off the live site.
 
-`index.html` is the hub: GOAL sidebar plus a `.cards` grid, one card per report. Its stylesheet and GOAL logo SVG are spliced verbatim from the sibling repo `../sc-review-report/index.html` so the two Supreme Choice sites stay identical — port changes from there rather than hand-editing tokens. Adding a report means adding both a `.cards` entry and a sidebar `nav` link.
+## Structure
 
-## The paired-file model
+```
+index.html                      report hub
+reports/1-SEO-Audit.html        search & technical audit  (11 sections, #s1–#s11)
+reports/2-Copy-Review.html      copy review & rewrites    (6 sections, #s1–#s6)
+```
 
-The two files are **complementary views of one 60-keyword dataset, and neither is a superset of the other**. You cannot regenerate one from the other:
+- `index.html` is the hub: navy header bar, an intro, one card per report, and a "first week, both lanes" priority list. Adding a report means adding a card here.
+- Each report links back with `href="../index.html"` and sideways to its sibling by bare filename (`1-SEO-Audit.html` / `2-Copy-Review.html`). Keep those three link paths intact when moving files.
+- Each report has a fixed 288px navy sidebar whose `<nav>` anchors to `#s1…#sN` on the main column. Adding or renumbering a section means updating both the nav and the section `id`.
 
-| File | Holds | Lacks |
-|---|---|---|
-| `Supreme-Choice-SEO-Keyword-Strategy-7-19-26.md` | one row per keyword: cluster, keyword, search intent, page title (50–60 chars), meta description (140–160 chars) | search volume, CPC |
-| `Supreme-Choice-SEO-Keyword-Report-7-19-26.html` | volume, CPC, cluster subtotals, charts, recommendations | titles, descriptions |
+## Editing the reports
 
-The HTML calls the `.md` "the companion table" and depends on it for the title/description deliverable. Edit them together.
+Every report is a single self-contained HTML file: inline `<style>`, inline SVG, base64-encoded screenshots, and an inline `<script>`; the only external request is the Google Fonts Inter webfont. Open one directly in a browser — a `@media print` block renders it to PDF.
 
-The dataset shape is 10 clusters × 6 keywords = 60. Volume and CPC come from Google Keyword Planner via Keywords Everywhere, US national — city-level terms (`... rancho cucamonga`) mostly report no volume and render as `&mdash;`.
+**Every figure in these pages is hand-authored, not computed at runtime.** Counts, totals, percentages and chart geometry are typed into the markup, and the same number often appears in several places — a card, a section heading, a table subtotal, the hub page's card blurb. Changing a data point means finding and updating each occurrence by hand, then checking the arithmetic; nothing errors when a number goes stale, the page just states something untrue.
 
-## Editing the HTML report: derived values are hand-encoded
+Where charts are driven by `data-*` attributes read by an `IntersectionObserver` on scroll, those attributes are percentages of a stated scale, not raw counts, and must be recalculated when the underlying values change. A stale attribute does not error — it silently draws the wrong chart.
 
-The report is a single self-contained HTML file (inline `<style>`, inline SVG logo, one inline `<script>`; the only external request is the Google Fonts Inter webfont). Open it directly in a browser — a `@media print` block renders it to PDF.
+Both reports date-stamp their data in the method & sources section (currently August 26, 2026). Re-running the audit means updating those stamps along with the figures.
 
-**Every aggregate in it is hand-authored, not computed at runtime.** Changing any keyword, volume, or intent value means updating all of these by hand:
+## Style
 
-- **Volume totals reconcile three ways to the same number** (currently 73,450): the exec-summary figure and KPI card, the section 02 cluster table (`<span class="big">`), and the section 05 per-cluster badges (`.kwt`) plus per-keyword values (`.kv`). All three sums must match.
-- **Intent counts** in the section 02 donut legend must sum to 60 and match the `.md`'s Search Intent column (currently commercial 30, informational 12, local 10, transactional 7, navigational 1).
-- **Donut geometry**: each `.seg` circle carries `data-dash` (percent of 60) and `data-offset` (cumulative percent of preceding segments). These are percentages, not counts, and must be recalculated when the intent mix changes.
-- **Bar widths**: each section 03 `<i data-w="...">` is a percentage of a 4,400-search cap stated in the section subhead. `insurance agent near me` (49,500/mo) is deliberately excluded from this scale and called out in the `.fnote` instead.
-- **"N of 60" / "N/6" counts**: the KPI cards and the section 02 *Measured* column count terms with reported data. Note that volume-measured and CPC-measured counts differ and are tracked separately.
-
-The `IntersectionObserver` at the bottom animates bars and donut segments by reading those `data-*` attributes on scroll. A stale attribute does not error — it silently draws the wrong chart. Verify totals arithmetically after editing rather than trusting the rendered page.
-
-## Report structure
-
-Fixed 288px navy sidebar + main column. Exec summary, then five numbered sections: `#s1` Key metrics → `#s2` Clusters and intent → `#s3` Top opportunities → `#s4` Recommendations → `#s5` Full keyword set. The sidebar `<nav>` anchors to these IDs; adding or renumbering a section means updating both.
-
-Colors are CSS custom properties on `:root` (`--blue`, `--navy`, `--mint`, etc.). Use them rather than hardcoding hex values, except in the chart segments where per-series fills are already inline.
+Colors are CSS custom properties on `:root` (`--blue`, `--navy`, `--mint`, `--ink`, `--body`, `--muted`, `--success`, `--warning`, `--error`, …). Use them rather than hardcoding hex values, except in chart segments where per-series fills are already inline. The two reports and the hub share the same token set — port a change across all three so the pages stay identical.

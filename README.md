@@ -1,30 +1,28 @@
-# Supreme Choice Insurance Solutions — SEO Keyword Reports
+# Supreme Choice Insurance Solutions — Site Audit Reports
 
-Organic search keyword research and content strategy for **Supreme Choice Insurance Solutions** (Rancho Cucamonga, CA), built on the **GOAL Platform** brand system.
+Search, technical and copy review deliverables for **Supreme Choice Insurance Solutions** (Rancho Cucamonga, CA), built on the **GOAL Platform** brand system.
 
 ## Overview
 
-This repository contains a standalone, single-file HTML report designed for browser viewing and PDF export. The report uses inline CSS and inline SVG with no build step and no external dependencies beyond the Inter webfont.
+This repository is a deliverables folder, not an application. Each page is a standalone, single-file HTML document designed for browser viewing and PDF export: inline CSS, inline SVG, base64 images, no build step, and no external dependency beyond the Inter webfont.
 
-The research covers non-standard auto and home coverage: 60 target keywords across 10 content clusters, 73,450 combined US monthly searches, $13.94 average CPC. Volume and CPC come from Google Keyword Planner via Keywords Everywhere (US national, pulled July 19, 2026).
+The current package audits `supreme-choice.com` after the August 21, 2026 rebuild — crawl, performance and markup data collected live on August 26, 2026; search volume and CPC from Google Keyword Planner plus clickstream (US, August 2026).
 
 ## Contents
 
-The current package (July 19, 2026):
-
 | File | Description |
 |------|-------------|
-| `index.html` | Landing page / report hub — sidebar nav linking to the report |
-| `Supreme-Choice-SEO-Keyword-Report-7-19-26.html` | SEO keyword report — key metrics, cluster and intent mix, top opportunities by volume and CPC, phased publishing plan, and the full 60-keyword set |
-| `Supreme-Choice-SEO-Keyword-Strategy-7-19-26.md` | Companion table — page title and meta description for each of the 60 keywords |
+| `index.html` | Landing page / report hub — intro, one card per report, and the "first week, both lanes" priority list |
+| `reports/1-SEO-Audit.html` | Search & technical audit — 11 sections: where the site stands, what the rebuild fixed, critical issues, site structure & demand, keyword targets, competitive position, technical checklist, titles & descriptions, action plan, what we need from you, method & sources |
+| `reports/2-Copy-Review.html` | Copy review & rewrites — 6 sections: coverage accuracy, copy review, paste-ready rewrites, action plan, what we need from you, method & sources |
 
-The HTML report and the markdown table are complementary views of one dataset: the report carries volume and CPC, the table carries the titles and descriptions. Neither is a superset of the other.
+The two reports cross-link to each other and back to the hub.
 
 ## Deployment
 
-The site is a zero-build static site, ready to deploy on **Vercel**:
+The site is a zero-build static site deployed on **Vercel** from `main`:
 
-- `index.html` serves at the root; the report is linked by relative path.
+- `index.html` serves at the root; reports are linked by relative path.
 - `vercel.json` keeps `.html` URLs intact (no `cleanUrls` rewrites), so links must include the `.html` extension.
 - `.vercelignore` excludes `README.md`, `CLAUDE.md`, and local tooling directories from the live site.
 
@@ -32,4 +30,4 @@ No build command, install step, or output directory is required — Vercel serve
 
 ## Working in this repo
 
-See `CLAUDE.md` for the editing invariants, in particular the fact that every aggregate in the report HTML (volume totals, intent counts, donut geometry, bar widths) is hand-authored and must be kept in sync by hand.
+See `CLAUDE.md` for the editing invariants — in particular that filenames stay hyphenated and space-free, and that every figure in the reports is hand-authored prose, not computed at runtime.
